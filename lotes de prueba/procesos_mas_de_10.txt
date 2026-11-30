@@ -1,0 +1,15 @@
+# Prueba con más de 10 procesos (solo se cargan los primeros 10 válidos)
+# id, tamaño(K), arribo, tiempo de irrupción
+1,100,0,4
+2,80,1,3
+3,120,2,5
+4,60,3,2
+5,90,4,4
+6,70,5,3
+7,110,6,2
+8,50,7,5
+9,130,8,3
+10,40,9,4
+11,100,10,3
+12,60,11,2
+13,80,12,4

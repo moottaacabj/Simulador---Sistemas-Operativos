@@ -1,0 +1,7 @@
+# Lote de prueba 1 (cátedra)
+# id, tamaño(K), tiempo de arribo, tiempo de irrupción
+1,120,3,2
+2,130,10,4
+3,40,10,1
+4,60,14,2
+5,90,20,2
